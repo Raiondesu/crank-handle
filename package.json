@@ -1,0 +1,40 @@
+{
+  "name": "@raiondesu/crank-handle",
+  "module": "index.js",
+  "type": "module",
+  "version": "0.0.0",
+  "license": "MIT",
+  "exports": {
+    "./index.js": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./install.js": {
+      "import": "./dist/install.js",
+      "types": "./dist/install.d.ts"
+    },
+    "./primitives.js": {
+      "import": "./dist/primitives.js",
+      "types": "./dist/primitives.d.ts"
+    },
+    "./tag.js": {
+      "import": "./dist/tag.js",
+      "types": "./dist/tag.d.ts"
+    },
+    "./tags.js": {
+      "import": "./dist/tags.js",
+      "types": "./dist/tags.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "bun ./build.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "solid-js": "^1.9.10"
+  },
+  "peerDependencies": {
+    "@b9g/crank": "^0.7.2",
+    "typescript": "^5"
+  }
+}
